@@ -107,10 +107,10 @@ class $modify(StartPosCell, LevelCell) {
         label->setPosition({size.width / 2, size.height / 2});
 
         // Bottom right, under the View button.
-        float width = m_mainLayer->getContentWidth();
+        float width = m_width;
         if (width <= 0.f) width = 356.f;
         button->setPosition(
-            m_compactView ? ccp(width - 110.f, 10.f) : ccp(width - 62.f, 14.f)
+            m_compactView ? ccp(width - 110.f, 10.f) : ccp(width - 50.f, 14.f)
         );
     }
 
